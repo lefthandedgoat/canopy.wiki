@@ -1,1 +1,1 @@
-Welcome to the canopy wiki!
+* [Change Log](https://github.com/lefthandedgoat/canopy/wiki/Change-Log)
