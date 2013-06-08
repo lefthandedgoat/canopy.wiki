@@ -1,5 +1,5 @@
 ### Version 0.7.7 - 06/08/2013
-* Fixed bug where text area's value was not being read correctly [Pull Request](https://github.com/lefthandedgoat/canopy/pull/80)
+* Fixed bug where text area's value was not being read correctly. [Pull Request](https://github.com/lefthandedgoat/canopy/pull/80)
 * (Breaking) Changed how start (browser) works.  If you had 'start "firefox"' before, you need to change it from the string "firefox" to just firefox.  You can also start browsers with profiles now. [Commit](https://github.com/lefthandedgoat/canopy/commit/f7bd2cbc8352a1cd252916d1953cd5914df13aa0)
 
 ### Version 0.7.6 - 05/26/2013
