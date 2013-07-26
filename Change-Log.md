@@ -1,6 +1,8 @@
 ### Version 0.7.8 - 07/26/2013
 * (Breaking) Deprecated HtmlReporter.  It was incomplete and not being worked on.
-
+* LiveHtmlReporter now pins its browser to the left
+* 'coverage' now accepts a url or unit.  Providing unit will create a coverage report of the page you are currently on
+* << (write) performance on select/options improved significantly
 
 ### Version 0.7.7 - 06/08/2013
 * Fixed bug where text area's value was not being read correctly. [Pull Request](https://github.com/lefthandedgoat/canopy/pull/80)
