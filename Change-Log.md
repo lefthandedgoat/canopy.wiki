@@ -5,7 +5,6 @@
 * Fixed problem looping over multiple elements when trying to click, and one or more of then failing to click.
 * Fixed problem with other contexts continuing to run when failfast was enabled.  All subsequent tests/contexts do not run.
 * Fixed problem with dealing with alerts not being reliable.
-* '<<' (write) performance on select/options improved significantly
 
 ### Version 0.7.8 - 07/26/2013
 * (Breaking) Deprecated HtmlReporter.  It was incomplete and not being worked on.
