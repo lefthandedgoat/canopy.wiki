@@ -1,3 +1,12 @@
+### Version 0.7.9 - 08/08/2013
+* Updated to Selenium 2.34.0. (http://selenium.googlecode.com/git/dotnet/CHANGELOG)
+* Added color to stack traces to point you at the first line of your code to help debugging.
+* Fixed problem looping over multiple elements when trying to write, and one or more of then failing to write.
+* Fixed problem looping over multiple elements when trying to click, and one or more of then failing to click.
+* Fixed problem with other contexts continuing to run when failfast was enabled.  All subsequent tests/contexts do not run.
+* Fixed problem with dealing with alerts not being reliable.
+* '<<' (write) performance on select/options improved significantly
+
 ### Version 0.7.8 - 07/26/2013
 * (Breaking) Deprecated HtmlReporter.  It was incomplete and not being worked on.
 * LiveHtmlReporter now pins its browser to the left
