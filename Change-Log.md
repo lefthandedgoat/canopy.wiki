@@ -1,3 +1,8 @@
+### Version 0.8.0 - 08/29/2013
+* Updated to Selenium 2.35.0. (http://selenium.googlecode.com/git/dotnet/CHANGELOG)
+* Added phantomJS as start option (Issue #94)
+* read, clear, selected, and deselected can now take a cssSelector/xpath/etc or an IWebElement (Issue #93)
+
 ### Version 0.7.9 - 08/08/2013
 * Updated to Selenium 2.34.0. (http://selenium.googlecode.com/git/dotnet/CHANGELOG)
 * Added color to stack traces to point you at the first line of your code to help debugging.
