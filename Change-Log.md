@@ -1,3 +1,7 @@
+### Version 0.8.0 - 09/02/2013
+* Added phantomJSProxyNone as start option to work around phantom performance problem [Issue #94] (https://github.com/lefthandedgoat/canopy/issues/94)
+* When using PhantomJS, no longer auto pin browser as it causes a slow down [Issue #96] (https://github.com/lefthandedgoat/canopy/issues/96)
+
 ### Version 0.8.0 - 08/29/2013
 * Updated to Selenium 2.35.0. (http://selenium.googlecode.com/git/dotnet/CHANGELOG)
 * Added phantomJS as start option [Issue #94] (https://github.com/lefthandedgoat/canopy/issues/94)
