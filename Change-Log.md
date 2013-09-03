@@ -1,4 +1,8 @@
-### Version 0.8.0 - 09/02/2013
+### Version 0.8.2 - 09/02/2013
+* Added several methods to LiveHtmlReport class allowing access to the report browser, executing of javascript, accessing the html of the report and saving the html [Issue #97] (https://github.com/lefthandedgoat/canopy/issues/97)
+
+
+### Version 0.8.1 - 09/02/2013
 * Added phantomJSProxyNone as start option to work around phantom performance problem [Issue #94] (https://github.com/lefthandedgoat/canopy/issues/94)
 * When using PhantomJS, no longer auto pin browser as it causes a slow down [Issue #96] (https://github.com/lefthandedgoat/canopy/issues/96)
 
