@@ -1,3 +1,6 @@
+### Version 0.8.3 - 09/03/2013
+* notDisplayed now correctly passes when checking for an element that does not exist [Issue #997] (https://github.com/lefthandedgoat/canopy/issues/99)
+
 ### Version 0.8.2 - 09/02/2013
 * Added several methods to LiveHtmlReport class allowing access to the report browser, execution of javascript, accessing the html of the report and saving the html [Issue #97] (https://github.com/lefthandedgoat/canopy/issues/97)
 
