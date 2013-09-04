@@ -1,5 +1,5 @@
 ### Version 0.8.3 - 09/03/2013
-* notDisplayed now correctly passes when checking for an element that does not exist [Issue #97] (https://github.com/lefthandedgoat/canopy/issues/99)
+* notDisplayed now correctly passes when checking for an element that does not exist [Issue #99] (https://github.com/lefthandedgoat/canopy/issues/99)
 * jquery and sizzle css selectors are now support (:not, :checked, :selected etc...) [Pull Request #98] (https://github.com/lefthandedgoat/canopy/pull/98)
 
 ### Version 0.8.2 - 09/02/2013
