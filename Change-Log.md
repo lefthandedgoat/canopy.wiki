@@ -1,3 +1,6 @@
+### Version 0.8.4 - 09/04/2013
+* (Breaking) renamed reportPath to reportTemplateUrl when adding a new feature.  New feature will automatically save a report to specified path on quit() when using LiveHtmlReporter [Issue #103] (https://github.com/lefthandedgoat/canopy/issue/103)
+
 ### Version 0.8.3 - 09/03/2013
 * notDisplayed now correctly passes when checking for an element that does not exist [Issue #99] (https://github.com/lefthandedgoat/canopy/issues/99)
 * jquery and sizzle css selectors are now supported (:not, :checked, :selected etc...) [Pull Request #98] (https://github.com/lefthandedgoat/canopy/pull/98)
