@@ -1,5 +1,5 @@
 ### Version 0.8.5 - 09/07/2013
-* (Breaking) previously element/elementWithin would return the first satisfactory element.  someElementWithin would throw an exception if there was more than one element.  Now all three will return first element.  If you want it to throw an exception if more than one is found, set 'throwIfMoreThanOneElement' configuration setting to true [Issue #105] (https://github.com/lefthandedgoat/canopy/issue/105)
+* (Breaking) previously element/elementWithin would return the first satisfactory element.  someElementWithin would throw an exception if there was more than one element.  Now all three will return first element.  If you want it to throw an exception if more than one is found, set 'throwIfMoreThanOneElement' configuration setting to true [Issue #105] (https://github.com/lefthandedgoat/canopy/issues/105)
 *  sleep now accepts floats instead of integers [Pull Request #106] (https://github.com/lefthandedgoat/canopy/pull/106)
 
 ### Version 0.8.4 - 09/04/2013
