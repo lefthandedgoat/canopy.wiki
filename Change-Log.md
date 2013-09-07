@@ -1,3 +1,7 @@
+### Version 0.8.5 - 09/07/2013
+* (Breaking) renamed reportPath to reportTemplateUrl when adding a new feature.  New feature will automatically save a report to specified path on quit() when using LiveHtmlReporter [Pull Request #103] (https://github.com/lefthandedgoat/canopy/pull/103)
+*  sleep now accepts floats instead of integers [Pull Request #104] (https://github.com/lefthandedgoat/canopy/pull/104)
+
 ### Version 0.8.4 - 09/04/2013
 * (Breaking) renamed reportPath to reportTemplateUrl when adding a new feature.  New feature will automatically save a report to specified path on quit() when using LiveHtmlReporter [Pull Request #103] (https://github.com/lefthandedgoat/canopy/pull/103)
 
