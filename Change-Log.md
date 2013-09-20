@@ -1,3 +1,6 @@
+### Version 0.8.7 - 09/20/2013
+* (Semi-Breaking) on check for url is now smarter. The original intention for using contains instead of equality was to disregard query strings.  That is now done more intelligently [Pull Request #107] (https://github.com/lefthandedgoat/canopy/pull/107)
+
 ### Version 0.8.6 - 09/11/2013
 * displayed and notDisplayed can now take a cssSelector/xpath/etc or an IWebElement [Issue #93] (https://github.com/lefthandedgoat/canopy/issues/93)
 
