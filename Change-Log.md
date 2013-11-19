@@ -1,3 +1,4 @@
+### Version 0.8.8 - 10/07/2013
 * Improvements to on [Pull Request #108] (https://github.com/lefthandedgoat/canopy/pull/108)
 
 ### Version 0.8.7 - 09/20/2013
