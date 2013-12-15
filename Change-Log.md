@@ -1,4 +1,4 @@
-### Version 0.9.0 - 10/07/2013
+### Version 0.9.0 - 12/15/2013
 * Updated to Selenium 2.38.0
 * Pulled in IPad/IPhone user agent support
 * General updates/improvements
