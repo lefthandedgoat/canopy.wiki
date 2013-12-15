@@ -1,3 +1,8 @@
+### Version 0.9.0 - 10/07/2013
+* Updated to Selenium 2.38.0
+* Pulled in IPad/IPhone user agent support
+* General updates/improvements
+
 ### Version 0.8.8 - 10/07/2013
 * Improvements to on [Pull Request #108] (https://github.com/lefthandedgoat/canopy/pull/108)
 
