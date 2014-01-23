@@ -1,3 +1,7 @@
+### Version 0.9.2 - 12/15/2013
+* Fix [Issue #126] (https://github.com/lefthandedgoat/canopy/issues/126)
+* (Semi-Breaking) Moved all the types to a new module: canopy.types.  You may need to add an open statement if you are referencing any of those types.
+
 ### Version 0.9.0 - 12/15/2013
 * Updated to Selenium 2.38.0
 * Pulled in IPad/IPhone user agent support
