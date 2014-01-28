@@ -4,6 +4,7 @@
 * (Semi-Breaking) Fixed [Issue #85] (https://github.com/lefthandedgoat/canopy/issues/85) 'element' and 'elements' are now reliable, meaning that they will try over and over until an element exists.
 * Added 'unreliableElements' which has the same behavior that 'elements' had if you relied on it
 * Fixed [Issue #91] (https://github.com/lefthandedgoat/canopy/issues/91) so that there are better error messages.  Suggestions for mistyped selectors is now back and improved!
+* Fixed [Issue #128] (https://github.com/lefthandedgoat/canopy/issues/128).  You can now add finders to canopy and it will search for things by you via your defined conventions.  Check the bottom of the basicTests/Program.fs for an example.
 
 ### Version 0.9.2 - 1/23/2014
 * Made the browser used for the html reporter configureable [Issue #126] (https://github.com/lefthandedgoat/canopy/issues/126)
