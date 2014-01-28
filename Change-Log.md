@@ -1,4 +1,4 @@
-### Version 0.9.2 - 1/27/2014
+### Version 0.9.3 - 1/27/2014
 * Fixed bug in html reporter if your test name had single ticks in it [Issue #127] (https://github.com/lefthandedgoat/canopy/issues/127)
 * Fix for #127 took a dependency on System.Web so make sure your canopy projects are not Client Profiles!
 * (Semi-Breaking) Fixed [Issue #85] (https://github.com/lefthandedgoat/canopy/issues/85) 'element' and 'elements' are now reliable, meaning that they will try over and over until an element exists.
