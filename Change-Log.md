@@ -1,3 +1,6 @@
+### Version 0.9.5 - 2/7/2014
+* Fixed subtle bugs in some actions [Issue #130] (https://github.com/lefthandedgoat/canopy/issues/130)
+
 ### Version 0.9.3 - 1/27/2014
 * Fixed bug in html reporter if your test name had single ticks in it [Issue #127] (https://github.com/lefthandedgoat/canopy/issues/127)
 * Fix for #127 took a dependency on System.Web so make sure your canopy projects are not Client Profiles!
