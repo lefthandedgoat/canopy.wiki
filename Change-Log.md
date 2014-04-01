@@ -3,7 +3,7 @@
 * Added waitFor2 which takes a message and function and uses the message as the error message if waitFor fails [Issue #136] (https://github.com/lefthandedgoat/canopy/issues/136)
 * Fixed problem where canopy would not work with VS 2010 [Issue #137] (https://github.com/lefthandedgoat/canopy/issues/137)
 * Updated to Selenium 2.41 [Issue #138] (https://github.com/lefthandedgoat/canopy/issues/138)
-* Now built in Release mode [Issue #139] (https://github.com/lefthandedgoat/canopy/issues/138)
+* Now built in Release mode [Issue #139] (https://github.com/lefthandedgoat/canopy/issues/139)
 * Added support for Firefox Aurora (nightly build) [Issue #141] (https://github.com/lefthandedgoat/canopy/issues/141)
 
 ### Version 0.9.5 - 2/7/2014
